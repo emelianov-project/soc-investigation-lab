@@ -230,6 +230,7 @@ Status distinguishes implemented work from published releases and future plans. 
 - [Detection Engine Architecture](docs/architecture/detection-engine.md) — released v0.3.0 loading, semantics, evaluation, and `DetectionMatch` boundary.
 - [Alert Management Architecture](docs/architecture/alert-management.md) — released v0.4.0 interfaces, evidence handling, queue behavior, and an offline example.
 - [Alert Management Contract](docs/alert-management-scope.md) — domain requirements for the v0.4.0 boundary.
+- [Investigation Workflow Contract](docs/investigations/investigation-workflow-scope.md) — planned v0.5.0 evidence, analyst decisions, and L2 handoff.
 - [Rule Authoring](docs/detections/rule-authoring.md) — supported fields/operators, safe examples, validation, and testing.
 - [v0.2.0 Release Notes](docs/releases/v0.2.0.md) — published event-processing release scope, validation, and limitations.
 - [v0.3.0 Release Notes](docs/releases/v0.3.0.md) — published Detection Engine release scope, validation, and limitations.
